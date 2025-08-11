@@ -1,0 +1,601 @@
+[20:16:55] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
+[20:16:55] [main/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
+[20:16:55] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLTweaker
+[20:16:55] [main/INFO] [FML]: Forge Mod Loader version 14.23.5.2855 for Minecraft 1.12.2 loading
+[20:16:55] [main/INFO] [FML]: Java is Java HotSpot(TM) 64-Bit Server VM, version 1.8.0_51, running on Windows 10:amd64:10.0, installed at E:\Games\Minecraft\.minecraft\runtime\jre-legacy\windows\jre-legacy
+[20:16:56] [main/INFO] [FML]: Searching E:\Games\Minecraft\.minecraft\mods for mods
+[20:16:56] [main/INFO] [FML]: Loading tweaker optifine.OptiFineForgeTweaker from OptiFine-OptiFine-1.12.2_HD_U_G5.jar
+[20:16:56] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[20:16:56] [main/INFO] [LaunchWrapper]: Loading tweak class name optifine.OptiFineForgeTweaker
+[20:16:56] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[20:16:56] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[20:16:56] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[20:16:56] [main/INFO] [LaunchWrapper]: Calling tweak class optifine.OptiFineForgeTweaker
+[20:16:56] [main/INFO] [STDOUT]: [optifine.OptiFineForgeTweaker:dbg:56]: OptiFineForgeTweaker: acceptOptions
+[20:16:56] [main/INFO] [STDOUT]: [optifine.OptiFineForgeTweaker:dbg:56]: OptiFineForgeTweaker: injectIntoClassLoader
+[20:16:56] [main/INFO] [STDOUT]: [optifine.OptiFineClassTransformer:dbg:242]: OptiFine ClassTransformer
+[20:16:56] [main/INFO] [STDOUT]: [optifine.OptiFineClassTransformer:dbg:242]: OptiFine ZIP file: E:\Games\Minecraft\.minecraft\mods\OptiFine-OptiFine-1.12.2_HD_U_G5.jar
+[20:16:56] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[20:16:58] [main/INFO] [FML]: Found valid fingerprint for Minecraft Forge. Certificate fingerprint e3c3d50c7c986df74c645c0ac54639741c90a557
+[20:16:58] [main/INFO] [FML]: Found valid fingerprint for Minecraft. Certificate fingerprint cd99959656f753dc28d863b46769f7f8fbaefcfc
+[20:16:58] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[20:16:58] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[20:16:58] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker
+[20:16:58] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker
+[20:16:58] [main/INFO] [STDOUT]: [optifine.OptiFineForgeTweaker:dbg:56]: OptiFineForgeTweaker: getLaunchArguments
+[20:16:58] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.client.main.Main}
+[20:16:59] [Client thread/INFO] [net.minecraft.client.Minecraft]: Setting user: Бот-Москвы
+[20:17:04] [Client thread/INFO] [net.optifine.reflect.Reflector]: [OptiFine] *** Reflector Forge ***
+[20:17:04] [Client thread/INFO] [net.optifine.reflect.Reflector]: [OptiFine] *** Reflector Vanilla ***
+[20:17:05] [Client thread/WARN] [net.minecraft.client.settings.GameSettings]: Skipping bad option: lastServer:
+[20:17:05] [Client thread/INFO] [net.minecraft.client.Minecraft]: LWJGL Version: 2.9.4
+[20:17:05] [Client thread/INFO] [Config]: [OptiFine] 
+[20:17:05] [Client thread/INFO] [Config]: [OptiFine] OptiFine_1.12.2_HD_U_G5
+[20:17:05] [Client thread/INFO] [Config]: [OptiFine] Build: 20210124-142939
+[20:17:05] [Client thread/INFO] [Config]: [OptiFine] OS: Windows 10 (amd64) version 10.0
+[20:17:05] [Client thread/INFO] [Config]: [OptiFine] Java: 1.8.0_51, Oracle Corporation
+[20:17:05] [Client thread/INFO] [Config]: [OptiFine] VM: Java HotSpot(TM) 64-Bit Server VM (mixed mode), Oracle Corporation
+[20:17:05] [Client thread/INFO] [Config]: [OptiFine] LWJGL: 2.9.4
+[20:17:05] [Client thread/INFO] [Config]: [OptiFine] OpenGL: NVIDIA GeForce GTX 1650 SUPER/PCIe/SSE2, version 4.6.0 NVIDIA 472.12, NVIDIA Corporation
+[20:17:05] [Client thread/INFO] [Config]: [OptiFine] OpenGL Version: 4.6.0
+[20:17:05] [Client thread/INFO] [Config]: [OptiFine] Maximum texture size: 32768x32768
+[20:17:06] [VersionCheck/INFO] [Config]: [OptiFine] Checking for new version
+[20:17:06] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] OpenGL Version: 4.6.0 NVIDIA 472.12
+[20:17:06] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] Vendor:  NVIDIA Corporation
+[20:17:06] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] Renderer: NVIDIA GeForce GTX 1650 SUPER/PCIe/SSE2
+[20:17:06] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] Capabilities:  2.0  2.1  3.0  3.2  4.0 
+[20:17:06] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] GL_MAX_DRAW_BUFFERS: 8
+[20:17:06] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] GL_MAX_COLOR_ATTACHMENTS_EXT: 8
+[20:17:06] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] GL_MAX_TEXTURE_IMAGE_UNITS: 32
+[20:17:06] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] Load shaders configuration.
+[20:17:06] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] Loaded shaderpack: (internal)
+[20:17:06] [Client thread/INFO] [Config]: [OptiFine] [Shaders] Delayed loading of block mappings after resources are loaded
+[20:17:06] [Client thread/INFO] [Config]: [OptiFine] [Shaders] Delayed loading of item mappings after resources are loaded
+[20:17:06] [Client thread/INFO] [Config]: [OptiFine] [Shaders] Delayed loading of entity mappings after resources are loaded
+[20:17:06] [VersionCheck/INFO] [Config]: [OptiFine] Version found: G5
+[20:17:07] [Client thread/INFO] [FML]: Forge Mod Loader has detected optifine OptiFine_1.12.2_HD_U_G5, enabling compatibility features
+[20:17:07] [Client thread/INFO] [FML]: -- System Details --
+Details:
+	Minecraft Version: 1.12.2
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 1.8.0_51, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode), Oracle Corporation
+	Memory: 64655520 bytes (61 MB) / 301989888 bytes (288 MB) up to 5268045824 bytes (5024 MB)
+	JVM Flags: 8 total; -Xmn128M -Xmx5000M -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	FML: 
+	Loaded coremods (and transformers): 
+	GL info: ' Vendor: 'NVIDIA Corporation' Version: '4.6.0 NVIDIA 472.12' Renderer: 'NVIDIA GeForce GTX 1650 SUPER/PCIe/SSE2'
+[20:17:07] [Client thread/INFO] [FML]: MinecraftForge v14.23.5.2855 Initialized
+[20:17:07] [Client thread/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients.
+[20:17:07] [Client thread/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient...
+[20:17:07] [Client thread/INFO] [FML]: Replaced 1227 ore ingredients
+[20:17:07] [Client thread/INFO] [FML]: Searching E:\Games\Minecraft\.minecraft\mods for mods
+[20:17:09] [Client thread/INFO] [FML]: Forge Mod Loader has identified 4 mods to load
+[20:17:09] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge] at CLIENT
+[20:17:09] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge] at SERVER
+[20:17:09] [Client thread/INFO] [net.minecraft.client.resources.SimpleReloadableResourceManager]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge
+[20:17:10] [Client thread/INFO] [FML]: Processing ObjectHolder annotations
+[20:17:10] [Client thread/INFO] [FML]: Found 1168 ObjectHolder annotations
+[20:17:10] [Client thread/INFO] [FML]: Identifying ItemStackHolder annotations
+[20:17:10] [Client thread/INFO] [FML]: Found 0 ItemStackHolder annotations
+[20:17:10] [Thread-3/INFO] [FML]: Using sync timing. 200 frames of Display.update took 378261700 nanos
+[20:17:10] [Client thread/INFO] [FML]: Configured a dormant chunk cache size of 0
+[20:17:10] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Starting version check at http://files.minecraftforge.net/maven/net/minecraftforge/forge/promotions_slim.json
+[20:17:10] [Client thread/INFO] [FML]: Applying holder lookups
+[20:17:10] [Client thread/INFO] [FML]: Holder lookups applied
+[20:17:10] [Client thread/INFO] [FML]: Applying holder lookups
+[20:17:10] [Client thread/INFO] [FML]: Holder lookups applied
+[20:17:10] [Client thread/INFO] [FML]: Applying holder lookups
+[20:17:10] [Client thread/INFO] [FML]: Holder lookups applied
+[20:17:10] [Client thread/INFO] [FML]: Applying holder lookups
+[20:17:10] [Client thread/INFO] [FML]: Holder lookups applied
+[20:17:10] [Client thread/INFO] [FML]: Injecting itemstacks
+[20:17:10] [Client thread/INFO] [FML]: Itemstack injection complete
+[20:17:10] [Client thread/INFO] [Config]: [OptiFine] *** Reloading textures ***
+[20:17:10] [Client thread/INFO] [Config]: [OptiFine] Resource packs: Default
+[20:17:10] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Starting up SoundSystem...
+[20:17:11] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: Initializing LWJGL OpenAL
+[20:17:11] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[20:17:11] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: OpenAL initialized.
+[20:17:11] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Sound engine started
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] Mipmap levels: 4
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] Multitexture: false
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/0_glass_white/glass_pane_white.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/0_glass_white/glass_white.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/10_glass_purple/glass_pane_purple.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/10_glass_purple/glass_purple.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/11_glass_blue/glass_blue.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/11_glass_blue/glass_pane_blue.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/12_glass_brown/glass_brown.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/12_glass_brown/glass_pane_brown.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/13_glass_green/glass_green.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/13_glass_green/glass_pane_green.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/14_glass_red/glass_pane_red.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/14_glass_red/glass_red.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/15_glass_black/glass_black.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/15_glass_black/glass_pane_black.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/1_glass_orange/glass_orange.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/1_glass_orange/glass_pane_orange.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/2_glass_magenta/glass_magenta.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/2_glass_magenta/glass_pane_magenta.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/3_glass_light_blue/glass_light_blue.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/3_glass_light_blue/glass_pane_light_blue.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/4_glass_yellow/glass_pane_yellow.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/4_glass_yellow/glass_yellow.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/5_glass_lime/glass_lime.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/5_glass_lime/glass_pane_lime.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/6_glass_pink/glass_pane_pink.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/6_glass_pink/glass_pink.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/7_glass_gray/glass_gray.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/7_glass_gray/glass_pane_gray.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/8_glass_silver/glass_pane_silver.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/8_glass_silver/glass_silver.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/9_glass_cyan/glass_cyan.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/9_glass_cyan/glass_pane_cyan.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/bookshelf.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/glass.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/glasspane.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/sandstone.properties
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] Multipass connected textures: false
+[20:17:14] [Client thread/INFO] [Config]: [OptiFine] BetterGrass: Parsing default configuration optifine/bettergrass.properties
+[20:17:15] [Client thread/INFO] [Config]: [OptiFine] Custom loader sprites: 3
+[20:17:15] [Client thread/INFO] [Config]: [OptiFine] Sprite dependencies: 5
+[20:17:15] [Client thread/INFO] [net.minecraft.client.renderer.texture.TextureMap]: Created: 1024x512 textures-atlas
+[20:17:15] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] allocateTextureMap 4 1024 512 
+[20:17:16] [Client thread/INFO] [Config]: [OptiFine] Animated sprites: 22
+[20:17:17] [Client thread/INFO] [FML]: Applying holder lookups
+[20:17:17] [Client thread/INFO] [FML]: Holder lookups applied
+[20:17:17] [Client thread/INFO] [FML]: Injecting itemstacks
+[20:17:17] [Client thread/INFO] [FML]: Itemstack injection complete
+[20:17:17] [Client thread/INFO] [FML]: Forge Mod Loader has successfully loaded 4 mods
+[20:17:17] [Client thread/WARN] [net.minecraft.client.settings.GameSettings]: Skipping bad option: lastServer:
+[20:17:17] [Client thread/INFO] [com.mojang.text2speech.NarratorWindows]: Narrator library for x64 successfully loaded
+[20:17:18] [Client thread/INFO] [net.optifine.Log]: [OptiFine] (Reflector) Class not present: mods.betterfoliage.client.BetterFoliageClient
+[20:17:18] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient]: Could not authorize you against Realms server: Invalid session id
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] *** Reloading custom textures ***
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] Natural Textures: Parsing default configuration "optifine/natural.properties"
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] Natural Textures: Valid only for textures from default resource pack
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_side = F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_side_overlay = F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_side_snowed = F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: mycelium_side = F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: mycelium_top = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_path_top = 4
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_path_side = F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: snow = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: coarse_dirt = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: dirt_podzol_top = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: farmland_wet = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: farmland_dry = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_granite = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_diorite = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_andesite = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: sandstone_top = 4
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: sandstone_bottom = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_slab_top = F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: end_stone = 4
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: gravel = 2
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: clay = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_oak = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_spruce = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_birch = F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_jungle = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_acacia = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_big_oak = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_oak_top = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_spruce_top = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_birch_top = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_jungle_top = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_acacia_top = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_big_oak_top = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_oak = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_spruce = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_birch = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_jungle = 2
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_big_oak = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_acacia = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: gold_ore = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: iron_ore = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: coal_ore = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: diamond_ore = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: redstone_ore = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: lapis_ore = 2F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: netherrack = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: quartz_ore = 2
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: soul_sand = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: glowstone = 4
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: redstone_lamp_on = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: redstone_lamp_off = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: prismarine_rough = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: obsidian = 4F
+[20:17:18] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: cactus_side = 2F
+[20:17:26] [Netty Client IO #0/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge] at SERVER
+[20:17:28] [Client thread/INFO] [net.minecraft.client.multiplayer.GuiConnecting]: Connecting to shim2.teslacraft.org., 25565
+[20:17:29] [Netty Client IO #2/INFO] [FML]: Aborting client handshake "VANILLA"
+[20:17:29] [Netty Client IO #2/INFO] [FML]: [Netty Client IO #2] Client side vanilla connection established
+[20:17:29] [Netty Client IO #2/INFO] [net.minecraft.client.resources.ResourcePackRepository]: Found file E:\Games\Minecraft\.minecraft\server-resource-packs\6b67017db3e3d23e14a2f6341715c34b04cc2e93 matching requested hash 336dbdbe050b95c92be4d50ebaf381629864e7b2
+[20:17:39] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ------------------------------------------------------------------\n Вы не привязали почту к своему аккаунту!\n Чтобы сделать это, используйте команду: /EMail <Почта>\n\n Обезопасьте ваш аккаунт! Если Вы забудете пароль,\n Или его кто-нибудь узнает и поменяет, то Вы\n Всегда сможете его восстановить, используя почту\n------------------------------------------------------------------
+[20:17:39] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] usedColorBuffers: 4
+[20:17:39] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] usedDepthBuffers: 1
+[20:17:39] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] usedShadowColorBuffers: 0
+[20:17:39] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] usedShadowDepthBuffers: 0
+[20:17:39] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] usedColorAttachs: 4
+[20:17:39] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] usedDrawBuffers: 1
+[20:17:39] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] Framebuffer created.
+[20:17:39] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] Reset model renderers
+[20:17:39] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] Reset world renderers
+[20:17:41] [Client thread/INFO] [net.minecraft.client.resources.SimpleReloadableResourceManager]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, 6b67017db3e3d23e14a2f6341715c34b04cc2e93
+[20:17:41] [Client thread/INFO] [Config]: [OptiFine] *** Reloading textures ***
+[20:17:41] [Client thread/INFO] [Config]: [OptiFine] Resource packs: 6b67017db3e3d23e14a2f6341715c34b04cc2e93
+[20:17:42] [Client thread/INFO] [net.minecraft.client.audio.SoundManager]: SoundSystem shutting down...
+[20:17:42] [Client thread/WARN] [net.minecraft.client.audio.SoundManager]: Author: Paul Lamb, www.paulscode.com
+[20:17:42] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Starting up SoundSystem...
+[20:17:42] [Thread-10/INFO] [net.minecraft.client.audio.SoundManager]: Initializing LWJGL OpenAL
+[20:17:42] [Thread-10/INFO] [net.minecraft.client.audio.SoundManager]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[20:17:42] [Thread-10/INFO] [net.minecraft.client.audio.SoundManager]: OpenAL initialized.
+[20:17:43] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Sound engine started
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] Mipmap levels: 4
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] Multitexture: false
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] Multipass connected textures: false
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/0_glass_white/glass_pane_white.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/0_glass_white/glass_white.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/10_glass_purple/glass_pane_purple.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/10_glass_purple/glass_purple.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/11_glass_blue/glass_blue.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/11_glass_blue/glass_pane_blue.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/12_glass_brown/glass_brown.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/12_glass_brown/glass_pane_brown.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/13_glass_green/glass_green.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/13_glass_green/glass_pane_green.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/14_glass_red/glass_pane_red.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/14_glass_red/glass_red.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/15_glass_black/glass_black.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/15_glass_black/glass_pane_black.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/1_glass_orange/glass_orange.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/1_glass_orange/glass_pane_orange.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/2_glass_magenta/glass_magenta.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/2_glass_magenta/glass_pane_magenta.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/3_glass_light_blue/glass_light_blue.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/3_glass_light_blue/glass_pane_light_blue.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/4_glass_yellow/glass_pane_yellow.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/4_glass_yellow/glass_yellow.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/5_glass_lime/glass_lime.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/5_glass_lime/glass_pane_lime.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/6_glass_pink/glass_pane_pink.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/6_glass_pink/glass_pink.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/7_glass_gray/glass_gray.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/7_glass_gray/glass_pane_gray.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/8_glass_silver/glass_pane_silver.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/8_glass_silver/glass_silver.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/9_glass_cyan/glass_cyan.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/9_glass_cyan/glass_pane_cyan.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/bookshelf.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/glass.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/glasspane.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/sandstone.properties
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] Multipass connected textures: false
+[20:17:44] [Client thread/INFO] [Config]: [OptiFine] BetterGrass: Parsing default configuration optifine/bettergrass.properties
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Scaled non power of 2: minecraft:items/events/dr7/tesladr7_9, 120 -> 128
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Scaled non power of 2: minecraft:items/events/dr7/tesladr7_6, 120 -> 128
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Scaled non power of 2: minecraft:items/events/dr7/tesladr7_5, 120 -> 128
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Scaled non power of 2: minecraft:items/events/dr7/tesladr7_8, 120 -> 128
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Scaled non power of 2: minecraft:items/events/dr7/tesladr7_7, 120 -> 128
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Scaled non power of 2: minecraft:items/events/dr7/tesladr7_2, 120 -> 128
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Scaled non power of 2: minecraft:items/events/dr7/tesladr7_1, 120 -> 128
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Scaled non power of 2: minecraft:items/events/dr7/tesladr7_4, 120 -> 128
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Scaled non power of 2: minecraft:items/events/dr7/tesladr7_3, 120 -> 128
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Scaled non power of 2: minecraft:items/events/dr7/tesladr7_s, 594 -> 608
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Custom loader sprites: 3
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Sprite dependencies: 5
+[20:17:45] [Client thread/INFO] [net.minecraft.client.renderer.texture.TextureMap]: Created: 1024x1024 textures-atlas
+[20:17:45] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] allocateTextureMap 4 1024 1024 
+[20:17:45] [Client thread/INFO] [Config]: [OptiFine] Animated sprites: 22
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] *** Reloading custom textures ***
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] Natural Textures: Parsing default configuration "optifine/natural.properties"
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] Natural Textures: Valid only for textures from default resource pack
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_side = F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_side_overlay = F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_side_snowed = F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: mycelium_side = F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: mycelium_top = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_path_top = 4
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_path_side = F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: snow = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: coarse_dirt = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: dirt_podzol_top = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: farmland_wet = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: farmland_dry = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_granite = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_diorite = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_andesite = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: sandstone_top = 4
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: sandstone_bottom = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_slab_top = F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: end_stone = 4
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: gravel = 2
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: clay = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_oak = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_spruce = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_birch = F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_jungle = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_acacia = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_big_oak = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_oak_top = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_spruce_top = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_birch_top = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_jungle_top = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_acacia_top = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_big_oak_top = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_oak = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_spruce = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_birch = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_jungle = 2
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_big_oak = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_acacia = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: gold_ore = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: iron_ore = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: coal_ore = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: diamond_ore = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: redstone_ore = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: lapis_ore = 2F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: netherrack = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: quartz_ore = 2
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: soul_sand = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: glowstone = 4
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: redstone_lamp_on = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: redstone_lamp_off = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: prismarine_rough = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: obsidian = 4F
+[20:17:46] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: cactus_side = 2F
+[20:17:51] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Сержант] lenasitnichenko: У меня есть для тебя отличная новость если ты еще не нашёл свой дискорд сервер, ведь у нас открылся Chill Room! Тут проходят ивенты такие как мафия и просмот фильмов. - https://discord.gg/vJdrTtRubK
+[20:17:51] [Client thread/WARN] [net.minecraft.client.audio.SoundManager]: Unable to play unknown soundEvent: minecraft:pusto
+[20:17:55] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [??Х????] [Генерал] FantaJoy: фанка +1 в лс ?
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ???????????????????????? Опрос ????????????????????????
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Для участия в опросе кликните по подходящему варианту
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Были ли у Вас проблемы на сервере СЕГОДНЯ?
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   §e1. §fИногда выкидывает из игры (Таймаут)
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   §e2. §fИногда выкидывает из игры (Другая ошибка)
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   §e3. §fИногда лагает при переходе на другую локацию
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   §e4. §fИногда не получается зайти на сервер
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   §e5. §fПроблем нет, всё хорошо
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   §e6. §fПроблемы есть, но не эти
+[20:17:58] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ?=========================???=========================?
+[20:18:02] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Ст. Лейтенант] nxszwx: fan +4
+[20:18:09] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] Глобальный чат выключен для новых игроков
+[20:18:09] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] Он будет разблокирован через 19 часов 47 минут игры на сервере
+[20:18:14] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Рядовой] InitiatorKote: Кто будет в Амонг по дискорду. Добавляйтесь Initiator#1379
+[20:18:18] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] Пожалуйста, не флудите. Одного сообщения достаточно, чтобы заинтересованные игроки ответили Вам
+[20:18:18] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Ст. Лейтенант] nxszwx: fan +4
+[20:18:31] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] Спасибо за участие в опросе! Вы выбрали вариант Проблем нет, всё хорошо
+[20:18:33] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [/swarp_m] [Мл. Сержант] Бот-Москвы: Ребят, напиши мне плес любой сообщение в ЛС
+[20:18:37] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Ст. Лейтенант] nxszwx: fan +3
+[20:18:38] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Рядовой] milfaaaaa2: Рк
+[20:18:39] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Рядовой] milfaaaaa2: Хорошо
+[20:18:43] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Рядовой] InitiatorKote: Кто будет в Амонг по дискорду. Добавляйтесь Initiator#1379
+[20:18:52] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Ст. Лейтенант] nxszwx: fan +2
+[20:18:57] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] Вы телепортированы в локацию Главный Хаб №1
+[20:19:06] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Подполковник] ~Мягкий_Авокадо~: фан 2
+[20:19:12] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [asphyxia] [Генерал] trhjirthjtojhy: Кто в дс
+[20:19:18] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Подполковник] Ray13:  Ищите с кем лампово пообщаться, поиграть, посмотреть аниме, сериалы, фильмы или просто весело провести время? Тогда Тебе Идеально К Нам !!!! Присоединяйся Скорей !!!! https://discord.gg/2NVCyJYtjB
+[20:19:19] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [/swarp_m] [Мл. Сержант] Бот-Москвы: Ребят, напишите мне плес сообщений в ЛС
+[20:19:28] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Сержант] lenasitnichenko: У меня есть для тебя отличная новость если ты еще не нашёл свой дискорд сервер, ведь у нас открылся Chill Room! Тут проходят ивенты такие как мафия и просмот фильмов. - https://discord.gg/vJdrTtRubK
+[20:19:54] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Капитан] _ITACHI_SAN_: Ищу клан топ играю
+[20:20:02] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Рядовой] InitiatorKote: Кто будет в Амонг по дискорду. Добавляйтесь Initiator#1379
+[20:20:11] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [????????] [Император] 21Dayzik21: Сезы +3 дон
+[20:20:16] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] Такого игрока никогда не было на сервере
+[20:20:17] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Прапорщик] ArinO4ka01: кто хочет поиграть в Амонг по дискорду.Дискорд Depressed#7766
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ????  PocT1k | 65D2-D276-6AC6  ????
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Статус: Офлайн
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Звание: [Император] 
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Клан:   §6/swarp_m
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Забанен:   Нет
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Имеет мут: Нет
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Регистрация: 28.02.2018 17:17:30 (Мск)
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Был в сети:  30.09.2021 19:17:57 (Мск)
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  История: 18 банов
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §l  §r       5 киков
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §l  §r       3 мута
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §l  §r       8 варнов
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Последние предупреждения:
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   читерство (АЛР)! (ТПС=20.0) (Пинг=56).
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   Беспричинное наказание [Блюститель: KpoJ3yLLIKa][VK]
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   сквернословие
+[20:20:20] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ????  PocT1k | 65D2-D276-6AC6  ????
+[20:20:27] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ????????????????????? Объявление ?????????????????????
+[20:20:27] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  §aОпробуйте интерактивное меню друзей,\n §aЕго можно открыть по команде: §b/PAFGUI
+[20:20:27] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ?=========================???=========================?
+[20:20:40] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [????????] [Император] 21Dayzik21: Сезы +1 дон
+[20:20:48] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [???????] [Подполковник] RP-106-N: Я
+[20:20:52] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [????????] [Подполковник] Captain_Leify: Ощихетео
+[20:20:56] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [????????] [Подполковник] Captain_Leify: щихетеооо
+[20:21:00] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [????????] [Подполковник] Captain_Leify: 1000-7
+[20:21:01] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [???????] [Подполковник] RP-106-N: Да
+[20:21:05] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [????????] [Подполковник] Captain_Leify: Я дед инсайд
+[20:21:06] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Сержант] lenasitnichenko: У меня есть для тебя отличная новость если ты еще не нашёл свой дискорд сервер, ведь у нас открылся Chill Room! Тут проходят ивенты такие как мафия и просмот фильмов. - https://discord.gg/vJdrTtRubK
+[20:21:06] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Прапорщик] ArinO4ka01: кто хочет поиграть в Амонг по дискорду.Дискорд Depressed#7766
+[20:21:07] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [????????] [Подполковник] Captain_Leify: Я дед инсааайд
+[20:21:21] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Рядовой] InitiatorKote: Кто будет в Амонг по дискорду. Добавляйтесь Initiator#1379
+[20:21:24] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Рядовой] InitiatorKote: Кто будет в Амонг по дискорду. Добавляйтесь https://discord.gg/5UhN4a6Thp
+[20:21:30] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §6[§cЯ §6-> Reiman_play§6] Привет
+[20:21:33] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Ст. Лейтенант] 2SENPAI8: фан +5
+[20:21:37] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §6[Reiman_play§6 -> §cМне§6] Привет
+[20:21:44] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Рядовой] InitiatorKote: Кто будет в Амонг по дискорду. Добавляйтесь Initiator#1379
+[20:21:53] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Рядовой] Reiman_play: Не спамь
+[20:21:57] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ????????????????????? Объявление ?????????????????????
+[20:21:57] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  §aЗвания (§dДонат§a) приходят за минуту!\n §aВсё происходит автоматически на сайте\n §aВсю информацию о званиях можно прочитать в меню: §b/Donate\n §eА звание можно приобрести\n §eна сайте автодоната: §bTeslaCraft.org
+[20:21:57] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ?=========================???=========================?
+[20:22:00] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Анархия] [Подполковник] Mistermaster: Бебра
+[20:22:01] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [Рядовой] InitiatorKote: Кто будет в Амонг по дискорду. Добавляйтесь Initiator#1379
+[20:22:38] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [TeslaCraft] Вы успешно телепортировались
+[20:22:40] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] Загрузка Ваших данных...
+[20:22:40] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] Данные успешно синхронизированы!
+[20:22:41] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [TeslaCraft] Бот-Москвы, приветствуем тебя в городе Москва! Ознакомься с правилами и информацией на спавне (/warp m)!
+[20:22:55] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [?] [/swarp_m] [Мл. Сержант] Бот-Москвы: Ребят, можете мне плес с ЛС что-то написать
+[20:23:03] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §6[Amele§6 -> §cМне§6] Я гей
+[20:23:07] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §6[§cЯ §6-> Amele§6] Я знал!
+[20:23:08] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §6[Gydra_24§6 -> §cМне§6] Могу
+[20:23:11] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Лк] [?] [?????] [Подполковник] KillzoneK: Стал попугеем?
+[20:23:13] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] Этот игрок ограничил приём сообщений в ЛС
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ????  Amele | FB90-A46D-91D7  ????
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Статус: Онлайн
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Звание: [Император] 
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Клан:   §0Sayo-nara
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Забанен:   Нет
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Имеет мут: Нет
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Регистрация: 05.12.2020 20:02:01 (Мск)
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Был в сети:  03.10.2021 20:23:25 (Мск)
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Местонахождение: Классическое выживание, Локация №2
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  История: 0 банов
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §l  §r       1 кик
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §l  §r       0 мутов
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §l  §r       0 варнов
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ????  Amele | FB90-A46D-91D7  ????
+[20:23:25] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Лк] [?] [?????] [Подполковник] KillzoneK: Уши в трубочку
+[20:23:29] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Викторина] Для ответа используйте команду /Answ <Ответ>
+[20:23:29] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Викторина] Время для ответа закончилось. Правильный ответ: -9.25
+[20:23:30] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Викторина] Для ответа используйте команду /Answ <Ответ>
+[20:23:30] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Викторина] Расшифруйте первым анаграмму йгвиар , чтобы выиграть!
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ????  Gydra_24 | 81FD-633D-2A56  ????
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Статус: Онлайн
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Звание: [Рядовой] 
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Забанен:   Нет
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Имеет мут: Нет
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Регистрация: 17.11.2018 12:50:51 (Мск)
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Был в сети:  03.10.2021 20:23:35 (Мск)
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Местонахождение: Классическое выживание, Локация №2
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  История: 0 банов
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §l  §r       0 киков
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §l  §r       3 мута
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] §l  §r       3 варна
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]  Последние предупреждения:
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   сквернословие
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   сквернословие
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT]   сквернословие
+[20:23:34] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] ????  Gydra_24 | 81FD-633D-2A56  ????
+[20:23:49] [Client thread/INFO] [net.minecraft.client.gui.GuiNewChat]: [CHAT] [Гл] [?] [/swarp_m] [Мл. Сержант] Бот-Москвы: Всем спасибо!
+[20:23:50] [Client thread/INFO] [net.minecraft.client.resources.SimpleReloadableResourceManager]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge
+[20:23:50] [Client thread/INFO] [Config]: [OptiFine] *** Reloading textures ***
+[20:23:50] [Client thread/INFO] [Config]: [OptiFine] Resource packs: Default
+[20:23:51] [Client thread/INFO] [net.minecraft.client.audio.SoundManager]: SoundSystem shutting down...
+[20:23:51] [Client thread/WARN] [net.minecraft.client.audio.SoundManager]: Author: Paul Lamb, www.paulscode.com
+[20:23:51] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Starting up SoundSystem...
+[20:23:51] [Thread-83/INFO] [net.minecraft.client.audio.SoundManager]: Initializing LWJGL OpenAL
+[20:23:51] [Thread-83/INFO] [net.minecraft.client.audio.SoundManager]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[20:23:51] [Thread-83/INFO] [net.minecraft.client.audio.SoundManager]: OpenAL initialized.
+[20:23:52] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Sound engine started
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] Mipmap levels: 4
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] Multitexture: false
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/0_glass_white/glass_pane_white.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/0_glass_white/glass_white.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/10_glass_purple/glass_pane_purple.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/10_glass_purple/glass_purple.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/11_glass_blue/glass_blue.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/11_glass_blue/glass_pane_blue.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/12_glass_brown/glass_brown.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/12_glass_brown/glass_pane_brown.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/13_glass_green/glass_green.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/13_glass_green/glass_pane_green.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/14_glass_red/glass_pane_red.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/14_glass_red/glass_red.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/15_glass_black/glass_black.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/15_glass_black/glass_pane_black.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/1_glass_orange/glass_orange.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/1_glass_orange/glass_pane_orange.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/2_glass_magenta/glass_magenta.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/2_glass_magenta/glass_pane_magenta.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/3_glass_light_blue/glass_light_blue.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/3_glass_light_blue/glass_pane_light_blue.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/4_glass_yellow/glass_pane_yellow.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/4_glass_yellow/glass_yellow.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/5_glass_lime/glass_lime.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/5_glass_lime/glass_pane_lime.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/6_glass_pink/glass_pane_pink.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/6_glass_pink/glass_pink.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/7_glass_gray/glass_gray.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/7_glass_gray/glass_pane_gray.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/8_glass_silver/glass_pane_silver.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/8_glass_silver/glass_silver.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/9_glass_cyan/glass_cyan.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/9_glass_cyan/glass_pane_cyan.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/bookshelf.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/glass.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/glasspane.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/sandstone.properties
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] Multipass connected textures: false
+[20:23:52] [Client thread/INFO] [Config]: [OptiFine] BetterGrass: Parsing default configuration optifine/bettergrass.properties
+[20:23:53] [Client thread/INFO] [Config]: [OptiFine] Custom loader sprites: 3
+[20:23:53] [Client thread/INFO] [Config]: [OptiFine] Sprite dependencies: 5
+[20:23:53] [Client thread/INFO] [net.minecraft.client.renderer.texture.TextureMap]: Created: 1024x512 textures-atlas
+[20:23:53] [Client thread/INFO] [net.optifine.shaders.SMCLog]: [Shaders] allocateTextureMap 4 1024 512 
+[20:23:53] [Client thread/INFO] [Config]: [OptiFine] Animated sprites: 22
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] *** Reloading custom textures ***
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] Natural Textures: Parsing default configuration "optifine/natural.properties"
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] Natural Textures: Valid only for textures from default resource pack
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_side = F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_side_overlay = F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_side_snowed = F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: mycelium_side = F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: mycelium_top = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_path_top = 4
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: grass_path_side = F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: snow = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: coarse_dirt = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: dirt_podzol_top = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: farmland_wet = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: farmland_dry = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_granite = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_diorite = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_andesite = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: sandstone_top = 4
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: sandstone_bottom = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: stone_slab_top = F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: end_stone = 4
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: gravel = 2
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: clay = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_oak = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_spruce = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_birch = F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_jungle = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_acacia = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_big_oak = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_oak_top = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_spruce_top = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_birch_top = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_jungle_top = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_acacia_top = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: log_big_oak_top = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_oak = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_spruce = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_birch = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_jungle = 2
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_big_oak = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: leaves_acacia = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: gold_ore = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: iron_ore = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: coal_ore = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: diamond_ore = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: redstone_ore = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: lapis_ore = 2F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: netherrack = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: quartz_ore = 2
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: soul_sand = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: glowstone = 4
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: redstone_lamp_on = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: redstone_lamp_off = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: prismarine_rough = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: obsidian = 4F
+[20:23:54] [Client thread/INFO] [Config]: [OptiFine] NaturalTextures: cactus_side = 2F
+[20:23:55] [Client thread/INFO] [FML]: Applying holder lookups
+[20:23:55] [Client thread/INFO] [FML]: Holder lookups applied
+[20:23:57] [Netty Client IO #4/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge] at SERVER
+[20:23:58] [Client thread/INFO] [net.minecraft.client.Minecraft]: Stopping!
+[20:23:58] [Client thread/INFO] [net.minecraft.client.audio.SoundManager]: SoundSystem shutting down...
+[20:23:58] [Client thread/WARN] [net.minecraft.client.audio.SoundManager]: Author: Paul Lamb, www.paulscode.com
